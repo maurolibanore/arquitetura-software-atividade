@@ -6,8 +6,8 @@ POST http://localhost:3002/pedidos
 Content-Type: application/json
 
 {
-  "produtoId": 1,
-  "quantidade": 2
+  "produtoId": 2,
+  "quantidade": 1
 }
 
 ### Buscar pedido por ID
